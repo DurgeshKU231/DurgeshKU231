@@ -1,13 +1,11 @@
 <!-- D/OS — Personal Developer Interface -->
 <!-- Build 001 | Durgesh Deshmukh -->
 
-<p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="D/OS — Durgesh Deshmukh"/>
-</p>
+<img src="./assets/hero.svg" width="100%" alt="D/OS — Durgesh Deshmukh"/>
 
----
+<br/>
 
-`01 / IDENTITY` · `PROFILE.INIT`
+<img src="./assets/section-01.svg" width="100%" alt="01 — Identity"/>
 
 ## Curiosity, structured.
 
@@ -28,9 +26,9 @@ My interests lie in transforming raw data into
 meaningful insights, understanding complex systems,
 and developing practical technology-driven solutions.
 
----
+<br/>
 
-`02 / TECHNICAL INDEX` · `STACK.MAP`
+<img src="./assets/section-02.svg" width="100%" alt="02 — Technical Index"/>
 
 | INDEX | DOMAIN | TOOLKIT |
 |:---|:---|:---|
@@ -42,61 +40,47 @@ and developing practical technology-driven solutions.
 | 06 | Environment | Git · VS Code · Jupyter |
 | 07 | Security | Cryptography · Security Fundamentals |
 
----
+<br/>
 
-
-`03 / PROJECT ARCHIVE` · `WORK.INDEX`
+<img src="./assets/section-03.svg" width="100%" alt="03 — Project Archive"/>
 
 ### Selected work.
 
 A collection of projects exploring data intelligence,
 secure systems and interactive software.
 
----
-
 #### `DOS / P001` — BlockVote
 
-**Blockchain-Based Secure Voting System**
-
-A project exploring the application of blockchain
-technology to secure and transparent digital voting.
+Blockchain-Based Secure Voting System
 
 - Domain: Blockchain & Cybersecurity
 - Focus: Voting integrity, transparency and security
-- Concepts: Distributed systems and cryptography
 - Classification: Academic major project
 
 ---
 
 #### `DOS / P002` — Operations Analytics
 
-**Business Operations Analytics**
-
-An analytical project exploring operational performance
-through structured business datasets.
+Business Operations Analytics
 
 - Domain: Data Analytics & Business Intelligence
 - Focus: Revenue, backlog, pipeline and utilization
 - Toolkit: Python and synthetic data generation
-- Classification: Analytics project
 
 ---
 
 #### `DOS / P003` — Typing Game
 
-**Interactive Typing Application**
-
-A browser-based application designed to provide
-an interactive typing practice experience.
+Interactive Typing Application
 
 - Domain: Web Development
 - Toolkit: HTML, CSS and JavaScript
-- Classification: Personal development project
 
+<sub>Project repositories to be published.</sub>
 
----
+<br/>
 
-`04 / RESEARCH & EXPERIMENTS` · `LAB.INDEX`
+<img src="./assets/section-04.svg" width="100%" alt="04 — Research and Experiments"/>
 
 | ID | EXPERIMENT | METHODOLOGY |
 |:---|:---|:---|
@@ -106,18 +90,23 @@ an interactive typing practice experience.
 | E04 | Dry Bean Classification | Decision Tree |
 | E05 | Market Basket Analysis | FP-Growth |
 
----
+<br/>
 
-`05 / ACTIVITY TELEMETRY` · `SIGNAL.LOG`
-
-<p align="center">
-  <img src="./assets/telemetry.svg" width="100%" alt="D/OS GitHub Activity Telemetry"/>
-</p>
+<img src="./assets/telemetry.svg" width="100%" alt="05 — Activity Telemetry"/>
 
 <sub>Automated contribution analysis · Python · GitHub API · GitHub Actions</sub>
 
----
+<br/>
 
-<p align="center">
-  <sub>D/OS — PERSONAL DEVELOPER INTERFACE / V.01</sub>
-</p>
+<img src="./assets/section-06.svg" width="100%" alt="06 — Establish Connection"/>
+
+### Let's build something meaningful.
+
+Open to entry-level opportunities, collaborations
+and conversations around data, analytics and technology.
+
+[GitHub](https://github.com/DurgeshKU231)
+
+<br/>
+
+<img src="./assets/footer.svg" width="100%" alt="D/OS — End of Transmission"/>
