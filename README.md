@@ -106,6 +106,8 @@ Open to entry-level opportunities, collaborations
 and conversations around data, analytics and technology.
 
 [GitHub](https://github.com/DurgeshKU231)
+&nbsp; / &nbsp;
+[Launch D/OS Cinematic Experience ↗](https://durgeshku231.github.io/dos-showcase/)
 
 <br/>
 
