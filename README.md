@@ -108,6 +108,16 @@ an interactive typing practice experience.
 
 ---
 
+`05 / ACTIVITY TELEMETRY` · `SIGNAL.LOG`
+
+<p align="center">
+  <img src="./assets/telemetry.svg" width="100%" alt="D/OS GitHub Activity Telemetry"/>
+</p>
+
+<sub>Automated contribution analysis · Python · GitHub API · GitHub Actions</sub>
+
+---
+
 <p align="center">
   <sub>D/OS — PERSONAL DEVELOPER INTERFACE / V.01</sub>
 </p>
