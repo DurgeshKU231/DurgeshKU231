@@ -44,6 +44,70 @@ and developing practical technology-driven solutions.
 
 ---
 
+
+`03 / PROJECT ARCHIVE` · `WORK.INDEX`
+
+### Selected work.
+
+A collection of projects exploring data intelligence,
+secure systems and interactive software.
+
+---
+
+#### `DOS / P001` — BlockVote
+
+**Blockchain-Based Secure Voting System**
+
+A project exploring the application of blockchain
+technology to secure and transparent digital voting.
+
+- Domain: Blockchain & Cybersecurity
+- Focus: Voting integrity, transparency and security
+- Concepts: Distributed systems and cryptography
+- Classification: Academic major project
+
+---
+
+#### `DOS / P002` — Operations Analytics
+
+**Business Operations Analytics**
+
+An analytical project exploring operational performance
+through structured business datasets.
+
+- Domain: Data Analytics & Business Intelligence
+- Focus: Revenue, backlog, pipeline and utilization
+- Toolkit: Python and synthetic data generation
+- Classification: Analytics project
+
+---
+
+#### `DOS / P003` — Typing Game
+
+**Interactive Typing Application**
+
+A browser-based application designed to provide
+an interactive typing practice experience.
+
+- Domain: Web Development
+- Toolkit: HTML, CSS and JavaScript
+- Classification: Personal development project
+
+
+---
+
+`04 / RESEARCH & EXPERIMENTS` · `LAB.INDEX`
+
+| ID | EXPERIMENT | METHODOLOGY |
+|:---|:---|:---|
+| E01 | Credit Card Fraud Analysis | PCA & Dimensionality Reduction |
+| E02 | Customer Data Preprocessing | Normalization & Outlier Detection |
+| E03 | Breast Cancer Classification | Naive Bayes |
+| E04 | Dry Bean Classification | Decision Tree |
+| E05 | Market Basket Analysis | FP-Growth |
+
+---
+
 <p align="center">
   <sub>D/OS — PERSONAL DEVELOPER INTERFACE / V.01</sub>
 </p>
