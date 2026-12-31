@@ -4,9 +4,9 @@
 <text x="730" y="32" fill="#a3a3a3" font-size="13" font-family="monospace">SIGNAL.LOG</text>
 <path d="M32 48 H868" stroke="#333"/>
 <text x="32" y="78" fill="#a3a3a3" font-size="13" font-family="monospace">CONTRIBUTIONS</text>
-<text x="32" y="121" fill="#f5f5f5" font-size="38" font-family="monospace">16</text>
+<text x="32" y="121" fill="#f5f5f5" font-size="38" font-family="monospace">26</text>
 <text x="320" y="78" fill="#a3a3a3" font-size="13" font-family="monospace">ACTIVE DAYS</text>
-<text x="320" y="121" fill="#f5f5f5" font-size="38" font-family="monospace">2</text>
+<text x="320" y="121" fill="#f5f5f5" font-size="38" font-family="monospace">3</text>
 <text x="610" y="78" fill="#a3a3a3" font-size="13" font-family="monospace">PEAK DAY</text>
 <text x="610" y="121" fill="#f5f5f5" font-size="38" font-family="monospace">14</text>
 <path d="M32 140 H868" stroke="#333"/>
@@ -66,7 +66,7 @@
 <rect x="804.91" y="165.00" width="10.25" height="90.00" fill="#dedede"/>
 <rect x="820.68" y="253.00" width="10.25" height="2.00" fill="#333333"/>
 <rect x="836.45" y="253.00" width="10.25" height="2.00" fill="#333333"/>
-<rect x="852.23" y="253.00" width="10.25" height="2.00" fill="#333333"/>
+<rect x="852.23" y="198.75" width="10.25" height="56.25" fill="#dedede"/>
 <text x="32" y="277" fill="#a3a3a3" font-size="11" font-family="monospace">WEEKLY CONTRIBUTIONS / LAST YEAR</text>
 <rect x="32.00" y="290" width="10.00" height="10" rx="1" fill="rgb(36,36,36)"/>
 <rect x="32.00" y="302" width="10.00" height="10" rx="1" fill="rgb(36,36,36)"/>
@@ -435,8 +435,9 @@
 <rect x="852.23" y="290" width="10.00" height="10" rx="1" fill="rgb(36,36,36)"/>
 <rect x="852.23" y="302" width="10.00" height="10" rx="1" fill="rgb(36,36,36)"/>
 <rect x="852.23" y="314" width="10.00" height="10" rx="1" fill="rgb(36,36,36)"/>
-<rect x="852.23" y="326" width="10.00" height="10" rx="1" fill="rgb(36,36,36)"/>
+<rect x="852.23" y="326" width="10.00" height="10" rx="1" fill="rgb(192,192,192)"/>
+<rect x="852.23" y="338" width="10.00" height="10" rx="1" fill="rgb(36,36,36)"/>
 <path d="M32 382 H868" stroke="#333"/>
 <text x="32" y="404" fill="#a3a3a3" font-size="11" font-family="monospace">SOURCE / GITHUB API</text>
-<text x="530" y="404" fill="#a3a3a3" font-size="11" font-family="monospace">SYNC / 2026-12-30 UTC</text>
+<text x="530" y="404" fill="#a3a3a3" font-size="11" font-family="monospace">SYNC / 2026-12-31 UTC</text>
 </svg>
